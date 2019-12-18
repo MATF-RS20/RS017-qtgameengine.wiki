@@ -25,7 +25,7 @@ Plans for the next week:
 
 Plans for next week:
 
-- Collisio detection with the right size of player detection
+- Collision detection with the right size of player detection
 - Basic animation implementation
 - Deeper implementation of class Player
 - Work on save/load options for game building 
